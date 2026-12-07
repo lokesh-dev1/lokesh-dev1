@@ -33,6 +33,14 @@ I enjoy coding, exploring new technologies, solving problems and building cool s
 - 💡 Curious about technology
 - 🔥 Eat. Sleep. Code. Repeat.
 
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lokesh-dev1&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lokesh-dev1&layout=compact&theme=tokyonight&hide_border=true)
+
+
 ---
 
 *Still learning, still building, still improving.* 🚀
